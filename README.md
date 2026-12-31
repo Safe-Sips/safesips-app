@@ -19,8 +19,8 @@ location while keeping their **exact** position private.
 safesips-app/
   shared/   @safesips/shared  - mask logic, wire types, payload validation (used everywhere)
   server/   @safesips/server  - Express + Socket.io real-time presence backend
-  web/      @safesips/web      - React + Vite + Leaflet web client (responsive, PWA)
-  mobile/   @safesips/mobile   - Expo + React Native + MapLibre native app
+  web/      @safesips/web     - React + Vite + Leaflet web client (responsive, PWA)
+  mobile/   @safesips/mobile  - Expo + React Native + MapLibre native app
 ```
 
 `shared`, `server`, and `web` are npm workspaces. `mobile` (Expo) is a separate
